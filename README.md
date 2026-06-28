@@ -1,4 +1,4 @@
-# 📚 ByteMart — EdTech Niche Course Bundle Store
+# 📚 EdTech Niche Course Bundle Store
 
 A fully functional course-selling React application with payment integration.
 
@@ -33,5 +33,5 @@ npm run build
 ## 🌐 Deploy
 Ready to deploy on **Vercel** or **Netlify** in one click.
 
-## 📬 Contact
-ByteMart Digital — [bytemartdigital.com](https://bytemartdigital.com)
+
+
